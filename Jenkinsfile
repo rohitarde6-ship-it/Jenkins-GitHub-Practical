@@ -18,6 +18,8 @@ pipeline {
             steps {
                 echo 'Checking Python Installation'
 
+                bat 'where python'
+
                 bat 'python --version'
             }
         }
